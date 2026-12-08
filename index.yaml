@@ -2,6 +2,16 @@ apiVersion: v1
 entries:
   tor-controller:
   - apiVersion: v2
+    appVersion: 0.11.57
+    created: "2026-12-08T02:33:46.807607776Z"
+    description: Tor hidden services controller for kubernetes
+    digest: e9a6f2dc8a2d9624431dcda9cf8663cb63f266dc66bd4bc35120e79e2f4b915e
+    name: tor-controller
+    type: application
+    urls:
+    - https://github.com/RinseCode/tor-controller/releases/download/tor-controller-0.2.56/tor-controller-0.2.56.tgz
+    version: 0.2.56
+  - apiVersion: v2
     appVersion: 0.11.56
     created: "2026-11-24T22:45:12.27679722Z"
     description: Tor hidden services controller for kubernetes
@@ -751,4 +761,4 @@ entries:
     urls:
     - https://github.com/bugfest/tor-controller/releases/download/tor-controller-0.1.0/tor-controller-0.1.0.tgz
     version: 0.1.0
-generated: "2026-11-24T22:45:12.276987316Z"
+generated: "2026-12-08T02:33:46.807815383Z"
