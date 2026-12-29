@@ -1,1 +1,1 @@
-FROM docker.io/rinsecode/tor:0.4.9.8@sha256:a2fb647fc05e2fe2bd70e31fc374233afc342051b955449bf43207b69d928675 AS tor
+FROM docker.io/rinsecode/tor:0.4.9.8@sha256:8f2705df18f86314011bdbe42dec8fd1a106a5f2651f0bf073e93d9ffa221142 AS tor
